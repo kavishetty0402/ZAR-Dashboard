@@ -1,0 +1,23 @@
+date,repo_after,change_bp,vote_hike,vote_hold,vote_cut,expected,note
+2021-11-18,3.75,25,,,,,"First hike of the cycle (rows before 2025-11 are from memory: check against resbank.co.za)"
+2022-01-27,4.00,25,,,,,
+2022-03-24,4.25,25,,,,,
+2022-05-19,4.75,50,,,,,
+2022-07-21,5.50,75,,,,,
+2022-09-22,6.25,75,,,,,
+2022-11-24,7.00,75,,,,,
+2023-01-26,7.25,25,,,,,
+2023-03-30,7.75,50,,,,,
+2023-05-25,8.25,50,,,,,"Peak of the cycle; held at 8.25% until Sep 2024"
+2024-09-19,8.00,-25,,,,,"First cut"
+2024-11-21,7.75,-25,,,,,
+2025-01-30,7.50,-25,,,,,
+2025-05-29,7.25,-25,,,,,
+2025-07-31,7.00,-25,,,,,"MPC signals preference for a 3% target"
+2025-11-20,6.75,-25,,,,cut,"Unanimous; first meeting under the 3% target"
+2026-01-29,6.75,0,0,4,2,hold,"Two members wanted a cut"
+2026-03-26,6.75,0,,,,hold,"US-Iran war; cutting cycle stopped"
+2026-05-28,7.00,25,4,2,0,hike,"First hike since 2023; fuel shock"
+2026-07-23,7.00,0,2,4,0,hike,"SURPRISE hold: most analysts expected a hike"
+2026-09-23,7.25,25,,,,hike,"Unanimous hike"
+2026-11-19,7.25,0,3,4,0,hold,"Hold 4-3; three wanted a hike. CPI 5.2%"

@@ -1,0 +1,8 @@
+currency,country,policy_rate,as_of,source
+ZAR,South Africa,7.25,2026-11-19,SARB MPC statement
+USD,United States,4.00,2026-10-28,FOMC (upper bound of 3.75-4.00%)
+MXN,Mexico,6.25,2026-11-05,Banxico
+BRL,Brazil,,,fill in (Copom)
+TRY,Turkey,,,fill in (CBRT)
+INR,India,,,fill in (RBI)
+IDR,Indonesia,,,fill in (Bank Indonesia)
